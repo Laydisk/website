@@ -1,0 +1,347 @@
+/* Мегатеги */
+body
+{
+    justify-content: center;
+    padding: 0;
+    margin: 0;
+}
+header
+{
+    margin-top: 10px;
+}
+h1
+{
+margin: 0;
+font-family: "Istok";
+}
+h2
+{
+margin: 0;
+font-family: "Istok";
+}
+h3
+{
+font-family: "Istok";
+}
+a
+{
+text-decoration: none;
+-webkit-text-fill-color: #000000;
+}
+
+/* Флексбоксы */
+.horizontal
+{
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+flex-wrap: wrap;
+margin: 10px;
+}
+.vertical
+{
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+flex-wrap: wrap;
+margin: 10px;
+}
+.vertical2
+{
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+flex-wrap: wrap;
+margin: 10px;
+background-color: rgb(250, 255, 240);
+border-style: solid;
+border-radius: 10px;
+border-width: 2px;
+}
+
+
+/* Кнопки */
+.knopka1
+{
+text-align: center;
+font-family: "Istok";
+font-size: 24px;
+border-style: solid;
+border-top-style: none;
+border-bottom-style: none;
+border-color: #ffffff;
+border-width: 2px;
+width: 300px;
+height: 50px;
+align-items: center;
+display: flex;
+justify-content: center;
+}
+.informburo
+{
+display: flex;
+text-align: center;
+font-family: "IstokBold";
+font-size: 24px;
+width: 190px;
+height: 50px;
+margin-left: 20px;
+margin-right: 20px;
+border-width: 2px;
+border-style: solid;
+border-radius: 10px;
+border-color: #444444;
+align-items: center;
+justify-content: center;
+box-shadow: 2px 2px 4px 2px rgba(0, 0, 0, 0.5);
+}
+.knopkafil
+{
+text-align: center;
+font-family: "Istok";
+font-size: 24px;
+margin: 10px;
+
+}
+.knopkavaka
+{
+text-align: center;
+font-family: "Istok";
+font-size: 24px;
+margin: 10px;
+border-style: solid;
+border-radius: 10px;
+border-color: #444444;
+}
+
+/* Менюшки */
+.menue
+{
+flex-direction: row;
+display: flex;
+text-align: center;
+height: auto;
+width: 1000px;
+justify-content: center;
+}
+.viborg
+{
+margin-top: 10px;
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+background: #8fc728;
+width: 100%;
+height: auto;
+}
+
+/* Разделительные полоски */
+.razdelitel
+{
+background: #ffffff;
+width: 100%;
+height: 3px;
+}
+.razdelitelshapka
+{
+background: #000000;
+width: 250px;
+height: 6px;
+margin-left: 3px;
+}
+.razdelitelbody
+{
+background: #000000;
+width: 100%;
+height: 6px;
+width: 150px;
+}
+.verticalpolosa
+{
+background-color: #000000;
+width: 6px;
+height: 500px;
+margin-left: 30px;
+margin-right: 30px;
+}
+.microchel
+{
+background-color: #000000;
+width: 1000px;
+height: 3px;
+}
+
+/* Картинки */
+.glavimg
+{
+height: 400px;
+width: 500px;
+margin: 20px;
+}
+.onasimg
+{
+margin: 10px;
+width: 580px;
+height: 480px;
+}
+.filialsimg
+{
+margin: 10px;
+width: 380px;
+height: 300px;
+}
+.ikonka
+{
+height: 50px;
+width: 50px;
+}
+.banner
+{
+width: 100%;
+height: auto;
+}
+
+/* Текстовые поля */
+.h2con
+{
+    margin-bottom: 10px;
+}
+.glavtext
+{
+text-align: center;
+margin: 20px;
+font-family: "Istok";
+font-size: 18px;
+width: 500px;
+height: 300px;
+}
+.onastext
+{
+text-align: center;
+margin: 20px;
+font-family: "Istok";
+font-size: 18px;
+width: 1000px;
+height: auto;    
+}
+.contactstext
+{
+text-align: center;
+margin: 20px 70px 20px 20px;
+font-family: "Istok";
+font-size: 18px;
+width: 365px;
+height: auto;    
+}
+.filialstext
+{
+text-align: center;
+font-family: "Istok";
+font-size: 18px;
+width: 350px;
+height: 280px;
+}
+.postavkitext
+{
+text-align: center;
+font-family: "Istok";
+font-size: 18px;
+}
+.contactsname
+{
+text-align: center;
+font-family: "Istok";
+width: 500px;
+}
+.contactsworkerz
+{
+font-family: "Istok";
+font-size: 18px;
+height: auto;
+width: auto;
+}
+.h1vaka
+{
+font-family: "Istok";
+}
+.h2vaka
+{
+font-family: "Istok";
+}
+.h3vaka
+{
+font-family: "Istok";
+margin: 5px;
+}
+.vakatext
+{
+text-align: center;
+font-family: "Istok";
+width: 300px;
+height: 70px;
+}
+.h2news
+{
+margin: 10px;
+font-family: "IstokBold";
+width: 1000px;
+font-size: 24px;
+}
+.newstext
+{
+margin: 10px;
+font-family: "Istok";
+width: 1000px;
+}
+.newsdata
+{
+margin: 10px;
+text-align: center;
+font-family: "Istok";
+}
+
+/* Подвальная секция */
+.podval
+{
+display: flex;
+flex-direction: row;
+align-items: center;
+justify-content: center;
+text-align: center;
+width: 100%;
+height: 50px;
+}
+.podnad
+{
+font-family: "Istok";
+font-size: 24px;
+margin-left: 20px;
+margin-right: 20px;
+}
+
+
+
+/* Шрифты */
+@font-face 
+{
+font-family: "Istok";  
+src: url("fonts/IstokWeb-Regular.ttf") format("truetype");
+font-style: normal; 
+font-weight: normal; 
+} 
+@font-face {
+font-family: "IstokItalic";
+src: url("fonts/IstokWeb-Italic.ttf");
+font-style: normal; 
+font-weight: normal;   
+}
+@font-face {
+font-family: "IstokBold";
+src: url("fonts/IstokWeb-Bold.ttf");
+font-style: normal; 
+font-weight: normal; 
+}
